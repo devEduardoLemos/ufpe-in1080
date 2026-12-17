@@ -11,12 +11,14 @@ br\ufpe\in1080\cases\caseD\before\Calculator.class
 br\ufpe\in1080\cases\DifferentialRunner.class
 br\ufpe\in1080\cases\caseC\before\Facade.class
 br\ufpe\in1080\analysis\ParameterTaintIfds$Problem.class
+br\ufpe\in1080\analysis\ParameterTaintIfds$AnalysisResult.class
 br\ufpe\in1080\cases\caseA\before\Facade.class
 br\ufpe\in1080\cases\caseB\after\Calculator.class
 br\ufpe\in1080\cases\caseD\after\Calculator.class
 br\ufpe\in1080\cases\caseD\before\Facade.class
 br\ufpe\in1080\analysis\ParameterTaintIfds$Problem$1.class
 br\ufpe\in1080\analysis\ParameterTaintIfds.class
+br\ufpe\in1080\analysis\DependencyComparisonRunner.class
 br\ufpe\in1080\analysis\BasicIfds$Problem$1.class
 br\ufpe\in1080\cases\caseB\before\Facade.class
 br\ufpe\in1080\cases\caseB\before\Calculator.class
